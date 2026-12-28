@@ -50,6 +50,7 @@ Hello! I am Corrado Petrelli, a passionate developer from Italy🇮🇹!
 ![](https://img.shields.io/badge/prettier-1A2C34?style=flat&logo=prettier&logoColor=F7BA3E)
 ![](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white)
 ![](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=Jira&logoColor=white)
+![](https://img.shields.io/badge/Claude_Code-555?logo=claude)
 
 ## Hobbies
 - Read manga 🇯🇵
