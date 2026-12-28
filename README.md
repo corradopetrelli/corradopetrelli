@@ -7,10 +7,7 @@
 <hr/>
 
 Hello! I am Corrado Petrelli, a passionate developer from Italy🇮🇹!
- 
-<a href='https://github.com/Il-Libro-Open-Source' target="_blank">
-  <img alt='Ambassador Il Libro Open Source' src='https://img.shields.io/badge/Ambassador%20Il%20Libro%20Open%20Source-📖-red.svg'/>
-  
+
 ## About Me
 - 🔭 Currently working as a Full Stack Developer at [@JointlyTech](https://github.com/JointlyTech).
 - 💡 I study every day to be able to improve my skills.
@@ -59,11 +56,3 @@ Hello! I am Corrado Petrelli, a passionate developer from Italy🇮🇹!
 
 ## Contact
 [![](https://img.shields.io/badge/-corradopetrelli-0077B5?style=flat&logo=Linkedin&logoColor=white)](https://linkedin.com/in/corradopetrelli/)
-
-
-<hr>
-<div style="text-align: center;">
-
-![corradopetrelli's GitHub stats](https://github-readme-stats.vercel.app/api?username=corradopetrelli&count_private=true&disable_animations=true&hide_rank=true&show_icons=true)
-
-</div> 
